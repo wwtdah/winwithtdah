@@ -109,7 +109,7 @@
 							</p>
 
 							<p>
-								Ce projet a vu le jour en 2018 et est resté actif jusqu'en 2022. Et puis, je suis devenue maman d’un petit garçon a besoin spécifique. Après une petite pause, j’ai décidé de réouvrir le projet pour faire ce qui me passionne.
+								Ce projet a vu le jour en 2018 et est resté actif jusqu'en 2022. Et puis, je suis devenue maman d’un petit garçon à besoins spécifiques. Après une petite pause, j’ai décidé de réouvrir le projet pour faire ce qui me passionne.
 							</p>
 
 							<p>
